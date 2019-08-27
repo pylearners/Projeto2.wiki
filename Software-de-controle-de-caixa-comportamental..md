@@ -14,7 +14,7 @@ habituado2 = str(input('O animal está habituado?'))
 if (habituado2 == 'sim'):
     print('Iniciar protoloco de aproximação.')
 
-**Fase de aproximação da barra.**
+**Regime de aproximação sucessivas.**
 
 from random import randint 
 
@@ -34,7 +34,7 @@ else:
     print('Animal permanece na mesma fase')
     print('Voltar ao treinamento.')
 
-**Fase de discriminação de Sons.**
+**Fase de discriminação de barras.**
 
 print('Fase de discriminação de sons')
 print('Quando animal ouvir som 1 deve tocar na barra esquerda, quando ouvir som 2 deve tocar na barra direita.')
