@@ -29,7 +29,7 @@ Obs: Valor deve ser adicionado pelo operador, mas em sua aplicação essa leitur
 // Digite número de repetições://
 
 
-**Se não houver confirmação da aproximação, a mensagem “Teste Cancelado”, será exibida.**
+**Se não houver confirmação da aproximação, a mensagem** //"Teste Cancelado”//**, será exibida.**
 
 **Com os números de repetições confirmadas o programa informará que o animal passou para próxima etapa, havendo também a inicialização da etapa 2, como demonstrado abaixo:**
 
